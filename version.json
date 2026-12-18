@@ -1,8 +1,8 @@
 {
   "cli": {
-    "version": "0.178.0",
-    "hash-linux-x64": "sha256-BQljD9KmXG3Zazu2/dfjkix4iZsyS+hnSPb8NTW4cF8=",
-    "hash-linux-arm64": "sha256-uxLCtwz73d+aMCZ5mYCgJlfpG/KVqUoUkLVPdguGneo="
+    "version": "0.179.0",
+    "hash-linux-x64": "sha256-i0ZdIchVR5g+K0x4n1wFB1t0b8/3zWdFW2VIHHjJPnQ=",
+    "hash-linux-arm64": "sha256-gi163cjBlsthpuNKb1+Vu9imCTLDSHhOcNZTVYIJegQ="
   },
   "acp": {
     "version": "0.16.0",
